@@ -1,0 +1,9 @@
+services:
+  hugo:
+    build: .
+    volumes:
+      - .:/srv
+    ports:
+      - "1313:1313"
+    environment:
+      - HUGO_BASEURL=http://localhost:1313

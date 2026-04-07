@@ -1,0 +1,193 @@
+/* Customização de Tipografia e Estilo */
+.hero-pulso {
+    min-height: 85vh;
+    background: radial-gradient(circle at 80% 20%, #1e293b 0%, #0a0f1a 100%) !important;
+}
+
+.fw-extrabold {
+    font-weight: 800;
+}
+
+.tracking-tight {
+    letter-spacing: -0.03em;
+}
+
+/* Efeito de Gradiente no Título (Compatível com Chrome/Safari) */
+.display-2 {
+    background: linear-gradient(180deg, #FFFFFF 0%, #94A3B8 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* Estilização das Barras de Dados */
+.bar-pulso {
+    width: 45px;
+    border-radius: 6px 6px 2px 2px;
+    transition: transform 0.6s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.bar-pulso:hover {
+    transform: scaleY(1.05);
+}
+
+.visual-wrapper {
+    background: rgba(255, 255, 255, 0.02);
+    backdrop-filter: blur(10px);
+}
+
+.hover-lift {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hover-lift:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 1rem 3rem rgba(0, 0, 0, 0.08) !important;
+}
+
+/* Customização do Badge de Numeração */
+.badge.rounded-circle {
+    width: 45px;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.1rem;
+}
+
+/* Tipografia dos Cards */
+.card-text {
+    line-height: 1.6;
+    font-size: 1.05rem;
+}
+
+#diagnostico .display-5 {
+    letter-spacing: -0.02em;
+}
+
+/* Animação do status dot */
+.animate-pulse {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.7); }
+    70% { box-shadow: 0 0 0 10px rgba(16, 185, 129, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0); }
+}
+
+/* Estilo dos itens de feature no Dark Mode */
+.feature-item {
+    transition: all 0.3s ease;
+}
+
+.feature-item:hover {
+    border-color: rgba(59, 130, 246, 0.4) !important;
+    background: rgba(59, 130, 246, 0.05) !important;
+}
+
+/* Simulação de circular chart minimalista */
+.circular-chart {
+    width: 60px;
+    height: 60px;
+    border: 4px solid rgba(59, 130, 246, 0.2);
+    border-top-color: #3b82f6;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.dashboard-preview {
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+    transform: perspective(1000px) rotateY(-5deg); /* Leve inclinação 3D */
+    transition: transform 0.5s ease;
+}
+
+.dashboard-preview:hover {
+    transform: perspective(1000px) rotateY(0deg);
+}
+
+/* Estilização da Timeline Vertical */
+.methodology-timeline {
+    position: relative;
+}
+
+.step-number-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.step-number {
+    width: 50px;
+    height: 50px;
+    background: #ffffff;
+    border: 2px solid #dee2e6;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 1.25rem;
+    color: #0d6efd;
+    z-index: 2;
+}
+
+.step-line {
+    width: 2px;
+    flex-grow: 1;
+    background: #dee2e6;
+    margin: 10px 0;
+}
+
+/* Efeito de destaque no passo final ou ativo */
+.step-item:last-child .step-number {
+    border-color: #0d6efd;
+}
+
+.step-content h4 {
+    letter-spacing: -0.01em;
+}
+
+.step-content p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+}
+
+/* Card de CTA Final */
+.cta-card {
+    background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%) !important;
+    border: 1px solid rgba(59, 130, 246, 0.2);
+}
+
+/* Elemento de design abstrato ao fundo do card */
+.cta-blob {
+    position: absolute;
+    top: -50%;
+    right: -10%;
+    width: 400px;
+    height: 400px;
+    background: radial-gradient(circle, rgba(59, 130, 246, 0.1) 0%, rgba(59, 130, 246, 0) 70%);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+/* Ajustes de responsividade para botões */
+@media (max-width: 768px) {
+    .cta-card {
+        text-align: center;
+    }
+    .cta-card ul {
+        text-align: left;
+        display: inline-block !important;
+    }
+}
+
+/* Suavização de scroll para links internos */
+html {
+    scroll-behavior: smooth;
+}

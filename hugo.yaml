@@ -1,0 +1,4 @@
+baseURL: https://example.org/
+locale: pt-br
+title: Pulso Consultoria
+disableKinds: ["taxonomy", "term"]
